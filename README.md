@@ -28,7 +28,9 @@ Pixel perfect UI inspired by real world e commerce apps
   <img src="https://github.com/user-attachments/assets/1a9ddf0b-da56-4673-994e-917d772cc1c3" width="250"/> 
 </p> <p align="center">
   <img src="https://github.com/user-attachments/assets/c94547e6-34e3-43c7-9b2d-e4b3f44d1122" width="250"/> 
-  <img src="https://github.com/user-attachments/assets/a212c971-4503-434f-9d02-e07ca0b483e2" width="250"/> </p>
+  <img src="https://github.com/user-attachments/assets/a212c971-4503-434f-9d02-e07ca0b483e2" width="250"/> 
+  <img width="1080" height="2400" alt="Image" src="https://github.com/user-attachments/assets/53b31665-054a-4ef4-ae4b-9cf2afa4780d" />
+</p>
 🛠️ Tech Stack
 
 Flutter
